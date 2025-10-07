@@ -1,0 +1,52 @@
+@import "tailwindcss";
+/* body{
+  padding:0px;
+  margin:0px;
+  background-image: url('https://tse2.mm.bing.net/th/id/OIP.XBIYVg3CwBISv-nzI9929gHaEK?pid=Api&P=0&h=180');
+  background-repeat:no-repeat;
+  background-size: cover;
+  
+} */
+
+img{
+    
+  width:100px;
+}
+
+
+
+image{
+  display: flex;
+  justify-content: center; 
+  align-items: center;    
+  height:10vh; 
+  text-align: center;
+  width:250px;        
+}
+
+.image img {
+  width: 350px; 
+}
+
+
+h1{
+  color:white;
+  font-size: 90px;
+  font-weight: bold;
+  text-align: center;
+}
+
+p{
+  text-align: center;
+  color:white;
+  font-size:30px ;
+}
+h2{
+  color:white;
+  font-size:250%;
+  font-weight:bold
+}
+h5{
+  color:white;
+  font-size: 140%;
+}
