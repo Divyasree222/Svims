@@ -5,7 +5,14 @@ import './App.css'
 
 import Header from './component/header'
 import About from './component/About'
-import Home from './component/Home'
+import Details from './component/Details'
+import Testimonial from './component/testimonal'
+import Price from './component/Price'
+import Demo from './component/Demo'
+import Visit from './component/Visit'
+import Get from './component/Get'
+import Footer from './component/Footer'
+
 
 
 function App() {
@@ -15,7 +22,13 @@ function App() {
     <>
      <Header/>
     <About/>
-    {/* <Home/> */}
+   <Details/>
+   <Testimonial/>
+   <Price/>
+   <Demo/>
+   <Visit/>
+   <Get/>
+   <Footer/>
     </>
   )
 }
